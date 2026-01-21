@@ -1,8 +1,13 @@
 import time as t
 from datetime import datetime,time
+import platform
+def define_path():
+    if platform.system() == "Windows":
+        return "C:\\Windows\\System32\\drivers\\etc\\hosts"
+    elif platform.system() == "Linux":
+        return "/etc/hosts"
 
-path = "C:\\Windows\\System32\\drivers\\etc\\hosts"
-
+path = define_path();
 def concatenar():
     existe = False
 # Abrimos archivo2.txt y leemos todas las líneas
