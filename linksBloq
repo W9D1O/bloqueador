@@ -1,0 +1,69 @@
+# ===============================
+# Redes sociales
+127.0.0.1 facebook.com
+127.0.0.1 www.facebook.com
+127.0.0.1 instagram.com
+127.0.0.1 www.instagram.com
+127.0.0.1 tiktok.com
+127.0.0.1 www.tiktok.com
+127.0.0.1 twitter.com
+127.0.0.1 x.com
+127.0.0.1 www.x.com
+127.0.0.1 reddit.com
+127.0.0.1 www.reddit.com
+127.0.0.1 pinterest.com
+127.0.0.1 www.pinterest.com
+# ===============================
+# Video y streaming
+127.0.0.1 youtube.com
+127.0.0.1 www.youtube.com
+127.0.0.1 m.youtube.com
+127.0.0.1 youtu.be
+127.0.0.1 netflix.com
+127.0.0.1 www.netflix.com
+127.0.0.1 twitch.tv
+127.0.0.1 www.twitch.tv
+127.0.0.1 spotify.com
+127.0.0.1 open.spotify.com
+# ===============================
+# Juegos y plataformas sociales
+127.0.0.1 roblox.com
+127.0.0.1 www.roblox.com
+127.0.0.1 steamcommunity.com
+127.0.0.1 store.steampowered.com
+127.0.0.1 chess.com
+127.0.0.1 www.chess.com
+# ===============================
+# Contenido / aprendizaje
+127.0.0.1 duolingo.com
+127.0.0.1 www.duolingo.com
+127.0.0.1 medium.com
+127.0.0.1 www.medium.com
+127.0.0.1 quora.com
+127.0.0.1 www.quora.com
+# ===============================
+# E-commerce
+127.0.0.1 amazon.com
+127.0.0.1 www.amazon.com
+127.0.0.1 mercadolibre.com
+127.0.0.1 www.mercadolibre.com
+127.0.0.1 aliexpress.com
+127.0.0.1 www.aliexpress.com
+127.0.0.1 ebay.com
+127.0.0.1 www.ebay.com
+# ===============================
+# Comunicación (sin WhatsApp ni Gmail)
+127.0.0.1 discord.com
+127.0.0.1 www.discord.com
+127.0.0.1 telegram.org
+127.0.0.1 web.telegram.org
+127.0.0.1 slack.com
+127.0.0.1 www.slack.com
+# ===============================
+# Productividad adictiva (Google sin Gmail)
+127.0.0.1 drive.google.com
+127.0.0.1 docs.google.com
+127.0.0.1 notion.so
+127.0.0.1 www.notion.so
+127.0.0.1 canva.com
+127.0.0.1 www.canva.com
